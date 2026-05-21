@@ -1,0 +1,14 @@
+# dependencies & build output
+node_modules
+dist
+dev-dist
+
+# local dev tooling & OS junk
+.claude
+.vercel
+.DS_Store
+*.log
+
+# Claude Design source/reference files (kept locally, not part of the app)
+# Remove this line if you'd rather keep the design history in the repo.
+design/
